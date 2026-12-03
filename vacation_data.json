@@ -234,7 +234,7 @@
             "activity": "숙면",
             "done": false
         }
-        }
+        
     ],
     "금요일": [
         {
@@ -460,6 +460,6 @@
             "activity": "숙면",
             "done": false
         }
-        }
+        
     ]
 }
