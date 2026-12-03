@@ -111,6 +111,19 @@ st.markdown("요일 선택")
 day_cols = st.columns(7)
 for i, day_name in enumerate(DAYS):
     with day_cols[i]:
+        st.markdown("""
+        <style>
+        button[kind="primary"] {
+        bacground-color: #F5F5DC !important;
+        border-color: #F5F5DC !important;
+        color: white !important;
+}
+button[kind="primary"]:hover {
+    bacground-color: #F5F5DC !important;
+    border-color: #2563EB !important;
+}
+</style>
+""", unsafe_allow_html+True)
         if st.button(
             day_name[:1],
             key=f"day_{i}",
@@ -131,7 +144,7 @@ total = len(items)
 completed = sum(1 for item in items if item.get("done", False))
 rate = int(completed / total * 100) if total else 0
 
-st.markdown(f"### 💜 {day} 시간표")
+st.markdown(f"### 💖 {day} 시간표")
 with st.container(border=True):
     metric_cols = st.columns([2, 1, 1])
     metric_cols[0].metric("오늘의 계획 달성률", f"{rate}%")
