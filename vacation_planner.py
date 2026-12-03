@@ -114,12 +114,12 @@ for i, day_name in enumerate(DAYS):
         st.markdown("""
         <style>
         button[kind="primary"] {
-        bacground-color: #F5F5DC !important;
+        background-color: #F5F5DC !important;
         border-color: #F5F5DC !important;
         color: white !important;
 }
 button[kind="primary"]:hover {
-    bacground-color: #F5F5DC !important;
+    background-color: #F5F5DC !important;
     border-color: #2563EB !important;
 }
 </style>
