@@ -116,7 +116,7 @@ for i, day_name in enumerate(DAYS):
         button[kind="primary"] {
         background-color: #F5F5DC !important;
         border-color: #F5F5DC !important;
-        color: white !important;
+        color: black !important;
 }
 button[kind="primary"]:hover {
     background-color: #F5F5DC !important;
