@@ -123,7 +123,7 @@ button[kind="primary"]:hover {
     border-color: #2563EB !important;
 }
 </style>
-""", unsafe_allow_html+True)
+""", unsafe_allow_html=True)
         if st.button(
             day_name[:1],
             key=f"day_{i}",
