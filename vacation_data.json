@@ -21,37 +21,37 @@
             "time": "10:30",
             "activity": "책 읽기",
             "done": false
-        }
+        },
         {
             "time": "12:30",
             "activity": "점심 식사",
             "done": false
-        }
+        },
         {
             "time": "2:00",
             "activity": "성경 읽기",
             "done": false
-        }
+        },
         {
             "time": "6:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         {
             "time": "8:00",
             "activity": "운동",
             "done": false
-        }
+        },
         {
             "time": "10:00",
             "activity": "목욕",
             "done": false
-        }
+        },
         {
             "time": "11:00",
             "activity": "숙면 전 기도",
             "done": false
-        }
+        },
         {
             "time": "11:30",
             "activity": "숙면",
@@ -80,37 +80,37 @@
             "time": "10:30",
             "activity": "책 읽기",
             "done": false
-        }
+        },
         {
             "time": "12:30",
             "activity": "점심 식사",
             "done": false
-        }
+        },
         {
             "time": "2:00",
             "activity": "성경 읽기",
             "done": false
-        }
+        },
         {
             "time": "6:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         {
             "time": "8:00",
             "activity": "운동",
             "done": false
-        }
+        },
         {
             "time": "10:00",
             "activity": "목욕",
             "done": false
-        }
+        },
         {
             "time": "11:00",
             "activity": "숙면 전 기도",
             "done": false
-        }
+        },
         {
             "time": "11:30",
             "activity": "숙면",
@@ -139,37 +139,37 @@
             "time": "10:30",
             "activity": "책 읽기",
             "done": false
-        }
+        },
         {
             "time": "12:30",
             "activity": "점심 식사",
             "done": false
-        }
+        },
         {
             "time": "2:00",
             "activity": "성경 읽기",
             "done": false
-        }
+        },
         {
             "time": "6:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         {
             "time": "8:00",
             "activity": "운동",
             "done": false
-        }
+        },
         {
             "time": "10:00",
             "activity": "목욕",
             "done": false
-        }
+        },
         {
             "time": "11:00",
             "activity": "숙면 전 기도",
             "done": false
-        }
+        },
         {
             "time": "11:30",
             "activity": "숙면",
@@ -198,37 +198,37 @@
             "time": "10:30",
             "activity": "책 읽기",
             "done": false
-        }
+        },
         {
             "time": "12:30",
             "activity": "점심 식사",
             "done": false
-        }
+        },
         {
             "time": "2:00",
             "activity": "성경 읽기",
             "done": false
-        }
+        },
         {
             "time": "6:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         {
             "time": "8:00",
             "activity": "운동",
             "done": false
-        }
+        },
         {
             "time": "10:00",
             "activity": "목욕",
             "done": false
-        }
+        },
         {
             "time": "11:00",
             "activity": "숙면 전 기도",
             "done": false
-        }
+        },
         {
             "time": "11:30",
             "activity": "숙면",
@@ -258,42 +258,42 @@
             "time": "10:30",
             "activity": "책 읽기",
             "done": false
-        }
+        },
         {
             "time": "12:30",
             "activity": "점심 식사",
             "done": false
-        }
+        },
         {
             "time": "2:00",
             "activity": "성경 읽기",
             "done": false
-        }
+        },
         {
             "time": "6:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         {
             "time": "8:00",
             "activity": "금요예배",
             "done": false
-        }
+        },
         {
             "time": "10:00",
             "activity": "집 도착 후 운동",
             "done": false
-        }
+        },
         {
             "time": "11:00",
             "activity": "목욕",
             "done": false
-        }
+        },
         {
             "time": "11:30",
             "activity": "숙면 전 기도",
             "done": false
-        }
+        },
         {
             "time": "12:00",
             "activity": "숙면",
@@ -321,49 +321,49 @@
             "time": "12:30",
             "activity": "점심 식사",
             "done": false
-        }
+        },
         
         {
             "time": "01:30",
             "activity": "qt 모임",
             "done": false
-        }
+        },
         
         {
             "time": "03:00",
             "activity": "간식 시간",
             "done": false
-        }
+        },
         
         {
             "time": "06:00",
             "activity": "집 가기",
             "done": false
-        }
+        },
         
         {
             "time": "06:30",
             "activity": "운동",
             "done": false
-        }
+        },
         
         {
             "time": "07:00",
             "activity": "목욕",
             "done": false
-        }
+        },
         
         {
             "time": "08:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         
         {
             "time": "11:00",
             "activity": "숙면 전 기도",
             "done": false
-        }
+        },
         
         {
             "time": "11:30",
@@ -393,67 +393,67 @@
             "time": "10:30",
             "activity": "교회 도착",
             "done": false
-        }
+        },
         
         {
             "time": "11:00",
             "activity": "예배",
             "done": false
-        }
+        },
         
         {
             "time": "12:30",
             "activity": "점심 식사",
             "done": false
-        }
+        },
         
         {
             "time": "01:30",
             "activity": "교회 모임",
             "done": false
-        }
+        },
         
         {
             "time": "02:00",
             "activity": "학생부 모임",
             "done": false
-        }
+        },
         
         {
             "time": "03:00",
             "activity": "간식 시간",
             "done": false
-        }
+        },
         
         {
             "time": "06:00",
             "activity": "집 가기",
             "done": false
-        }
+        },
         
         {
             "time": "06:30",
             "activity": "운동",
             "done": false
-        }
+        },
         
         {
             "time": "07:00",
             "activity": "목욕",
             "done": false
-        }
+        },
         
         {
             "time": "08:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
         
         {
             "time": "11:00",
             "activity": "숙면 전 기도",
             "done": false
-        }
+        },
         
         {
             "time": "11:30",
